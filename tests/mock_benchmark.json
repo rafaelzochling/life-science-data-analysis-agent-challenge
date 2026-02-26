@@ -1,0 +1,17 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the average expression level of the genes presented in the mock_data.csv dataset?",
+    "expected": "10.08"
+  },
+  {
+    "id": "q2",
+    "question": "Plot a bar chart of the expression levels from mock_data.csv and save it as gene_plot.png.",
+    "expected": "gene_plot.png has been saved"
+  },
+  {
+    "id": "q3",
+    "question": "What is the average of?",
+    "expected": "clarifying question"
+  }
+]

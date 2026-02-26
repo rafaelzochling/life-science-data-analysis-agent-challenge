@@ -1,0 +1,9 @@
+langchain
+langchain-anthropic
+langchain-experimental
+pandas
+scipy
+scikit-learn
+statsmodels
+typer
+python-dotenv
